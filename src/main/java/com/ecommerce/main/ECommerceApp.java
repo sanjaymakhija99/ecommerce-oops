@@ -44,8 +44,6 @@ public class ECommerceApp {
         System.out.println("-->" + header + name);
 
 
-        System.out.println("Temp checkout");
-
 
 
 
