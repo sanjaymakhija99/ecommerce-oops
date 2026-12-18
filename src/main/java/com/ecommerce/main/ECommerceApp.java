@@ -35,13 +35,7 @@ public class ECommerceApp {
 
     public static void main(String[] args) {
 
-
-        String header = "my name is ";
-        String name = "sanjay";
-
-
-
-        System.out.println("-->" + header + name);
+        System.out.println("Welcome to Object oriented class");
 
 
 
